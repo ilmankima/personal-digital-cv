@@ -100,8 +100,8 @@ export function matchLocalIntent(query: string, defaultLang: TerminalLang = 'id'
 
   if (/\b(siapa|who|ilman|profil|profile|tentang|about|summary|ringkasan|halo|hello|hi|hai)\b/.test(lower)) {
     return lang === 'en'
-      ? `I am the AI assistant for ${profileData.fullName} — ${profileData.headline}. He is a D4 Telecom Engineering student at Polines (GPA 3.70/4.00), BNSP RF Engineer & Cisco CCNA certified, and Application Engineer Intern at Rohde & Schwarz Indonesia.`
-      : `Saya asisten AI untuk ${profileData.fullName} (${profileData.headline}). Ia mahasiswa D4 Teknik Telekomunikasi Polines (IPK 3.70/4.00), tersertifikasi BNSP RF Engineer & Cisco CCNA, serta Application Engineer Intern di Rohde & Schwarz Indonesia.`;
+      ? `I am the AI assistant for ${profileData.fullName} — ${profileData.headline}. He is a D4 Telecom Engineering student at Polines, BNSP RF Engineer & Cisco CCNA certified, and Application Engineer Intern at Rohde & Schwarz Indonesia.`
+      : `Saya asisten AI untuk ${profileData.fullName} (${profileData.headline}). Ia mahasiswa D4 Teknik Telekomunikasi Polines, tersertifikasi BNSP RF Engineer & Cisco CCNA, serta Application Engineer Intern di Rohde & Schwarz Indonesia.`;
   }
 
   if (OFF_TOPIC_PATTERNS.test(clean)) {

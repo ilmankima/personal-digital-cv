@@ -435,17 +435,17 @@ const EN_STRINGS: UiStrings = {
 
 const EN_PROFILE_OVERRIDES: Partial<ProfileData> = {
   subHeadline:
-    'Applied Bachelor (D4) Telecommunications Engineering student at Politeknik Negeri Semarang (GPA 3.70/4.00), certified BNSP RF Engineer and Cisco CCNA. Experienced as an Application Engineer Intern at Rohde & Schwarz Indonesia in RF test & measurement, Python/SCPI automation, embedded IoT/AIoT systems, and robotics PCB engineering.',
+    'Applied Bachelor (D4) Telecommunications Engineering student at Politeknik Negeri Semarang, certified BNSP RF Engineer and Cisco CCNA. Experienced as an Application Engineer Intern at Rohde & Schwarz Indonesia in RF test & measurement, Python/SCPI automation, embedded IoT/AIoT systems, and robotics PCB engineering.',
   aboutSubheadline:
     'Bridging telecommunications theory with precision RF instrumentation testing, enterprise networking, and embedded hardware engineering.',
   aboutParagraphs: [
-    'Pursuing an Applied Bachelor (D4) in Telecommunications Engineering at Politeknik Negeri Semarang (2023 – Present, GPA 3.70/4.00) built on an Industrial Automation foundation from SMK Negeri 2 Kendal (avg. 88/100), combining RF engineering, DSP, computer networks, and fiber optics with embedded automation.',
+    'Pursuing an Applied Bachelor (D4) in Telecommunications Engineering at Politeknik Negeri Semarang (2023 – Present) built on an Industrial Automation foundation from SMK Negeri 2 Kendal (avg. 88/100), combining RF engineering, DSP, computer networks, and fiber optics with embedded automation.',
     'Proven through industry internship experience at Rohde & Schwarz Indonesia, leading the digital manufacturing venture D3KAT, SAR rescue robot electrical/PCB research at KRSRI, and national to international innovation honors.',
   ],
   metrics: [
     {
-      value: '3.70 / 4.00',
-      label: 'GPA D4 Telecom Engineering',
+      value: '8+ Projects',
+      label: 'RF, AIoT & Robotics Systems',
       detail: 'Politeknik Negeri Semarang',
       targetSection: 'experience',
     },
@@ -753,7 +753,7 @@ const EN_EDUCATION: Record<
 > = {
   'edu-polines': {
     program: 'Applied Bachelor (D4) in Telecommunications Engineering',
-    scoreLabel: 'GPA',
+    scoreLabel: 'Program',
     summary:
       'Focused on RF engineering, telecommunications systems, computer networks, DSP, fiber optics, and IoT systems.',
   },

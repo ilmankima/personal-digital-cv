@@ -260,10 +260,10 @@ export function Hero({ onOpenTerminal }: HeroProps) {
             <div className="grid grid-cols-3 gap-4 sm:gap-8">
               <div>
                 <div className="font-display text-3xl font-semibold tracking-tight text-[var(--ink)] sm:text-4xl">
-                  3.70
+                  8+
                 </div>
                 <div className="mt-1 font-mono text-xs font-medium tracking-wider text-[var(--ink-2)] uppercase">
-                  {t.hero.kpiGpa}
+                  Projects
                 </div>
               </div>
               <div>

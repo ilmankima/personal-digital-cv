@@ -14,7 +14,7 @@ export const profileData: ProfileData = {
   slogan: 'Engineering Reliable Signals.',
   headline: 'Telecommunications & RF Engineer • Network Operations & AIoT Developer',
   subHeadline:
-    'Mahasiswa Sarjana Terapan (D4) Teknik Telekomunikasi Politeknik Negeri Semarang (IPK 3.70/4.00) dengan sertifikasi kompetensi BNSP RF Engineer dan Cisco CCNA. Berpengalaman sebagai Application Engineer Intern di Rohde & Schwarz Indonesia dalam pengujian instrumen RF, otomasi pengukuran berbasis Python/SCPI, serta pengembangan sistem tertanam IoT, AIoT, dan PCB robotika.',
+    'Mahasiswa Sarjana Terapan (D4) Teknik Telekomunikasi Politeknik Negeri Semarang dengan sertifikasi kompetensi BNSP RF Engineer dan Cisco CCNA. Berpengalaman sebagai Application Engineer Intern di Rohde & Schwarz Indonesia dalam pengujian instrumen RF, otomasi pengukuran berbasis Python/SCPI, serta pengembangan sistem tertanam IoT, AIoT, dan PCB robotika.',
   email: 'ilmankima@gmail.com',
   whatsappDisplay: '+62 896-5918-0009',
   whatsappUrl: 'https://wa.me/6289659180009',
@@ -28,7 +28,7 @@ export const profileData: ProfileData = {
   aboutSubheadline:
     'Menghubungkan teori sistem telekomunikasi dengan pengujian instrumen RF, jaringan enterprise, dan rekayasa perangkat keras tertanam.',
   aboutParagraphs: [
-    'Menempuh pendidikan Sarjana Terapan (D4) Teknik Telekomunikasi di Politeknik Negeri Semarang (2023 – Present, IPK 3.70/4.00) di atas fondasi SMK Negeri 2 Kendal jurusan Teknik Otomasi Industri (rata-rata 88/100), memadukan rekayasa Radio Frekuensi (RF), pemrosesan sinyal digital, jaringan komputer, dan komunikasi serat optik dengan sistem tertanam serta otomasi.',
+    'Menempuh pendidikan Sarjana Terapan (D4) Teknik Telekomunikasi di Politeknik Negeri Semarang (2023 – Present) di atas fondasi SMK Negeri 2 Kendal jurusan Teknik Otomasi Industri (rata-rata 88/100), memadukan rekayasa Radio Frekuensi (RF), pemrosesan sinyal digital, jaringan komputer, dan komunikasi serat optik dengan sistem tertanam serta otomasi.',
     'Teruji melalui pengalaman industri sebagai Application Engineer Intern di Rohde & Schwarz Indonesia, kepemimpinan Departemen IT & Media PPNH, unit manufaktur digital D3KAT, riset kelistrikan robot KRSRI, serta berbagai hibah dan prestasi tingkat nasional maupun internasional.',
   ],
   aboutChips: [
@@ -42,8 +42,8 @@ export const profileData: ProfileData = {
   aboutBadge: 'BNSP RF Engineer • Cisco CCNA',
   metrics: [
     {
-      value: '3.70 / 4.00',
-      label: 'GPA D4 Telecom Engineering',
+      value: '8+ Projects',
+      label: 'RF, AIoT & Robotics Systems',
       detail: 'Politeknik Negeri Semarang',
       targetSection: 'experience',
     },
@@ -76,8 +76,8 @@ export const educationItems: EducationItem[] = [
     institution: 'Politeknik Negeri Semarang',
     program: 'D4 Teknik Telekomunikasi (Sarjana Terapan)',
     period: '2023 – Present',
-    scoreLabel: 'IPK',
-    scoreValue: '3.70 / 4.00',
+    scoreLabel: 'Program',
+    scoreValue: 'D4 Telecom',
     active: true,
     logoText: 'POLINES',
     logoSrc: '/logos/polines.png',
