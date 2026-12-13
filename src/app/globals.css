@@ -1,0 +1,408 @@
+@import "tailwindcss";
+
+:root {
+  --paper: #F8FAFC;
+  --surface: #FFFFFF;
+  --panel: #EFF4FA;
+  --ink: #334155;
+  --ink-2: #526075;
+  --night: #273244;
+  --navy: #2E3B4E;
+  --card-dark: #37465C;
+  --on-dark: #F8FAFC;
+  --on-dark-2: #CBD5E1;
+  --sky: #38BDF8;
+  --cyan: #0EA5E9;
+  --blue-deep: #0369A1;
+  --indigo: #818CF8;
+  --line: rgba(51, 65, 85, 0.12);
+  --line-dark: rgba(203, 213, 225, 0.16);
+  --glow: 0 12px 32px rgba(14, 165, 233, 0.12);
+  --shadow: 0 10px 30px rgba(51, 65, 85, 0.06);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-wipe: cubic-bezier(0.76, 0, 0.24, 1);
+}
+
+@theme inline {
+  --font-display: var(--font-display);
+  --font-sans: var(--font-sans);
+  --font-mono: var(--font-mono);
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--paper);
+  color: var(--ink);
+}
+
+body {
+  background-color: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-sans), system-ui, -apple-system, sans-serif;
+  overflow-x: clip;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+::selection {
+  background-color: #BAE6FD;
+  color: #1E293B;
+}
+
+::-moz-selection {
+  background-color: #BAE6FD;
+  color: #1E293B;
+}
+
+/* Global focus indicator */
+:focus-visible {
+  outline: 2px solid var(--sky);
+  outline-offset: 3px;
+}
+
+[data-skip-preloader='1'] #rf-preloader {
+  display: none !important;
+}
+
+/* Typography scale */
+.type-hero-name {
+  font-family: var(--font-display), Georgia, serif;
+  font-size: clamp(44px, 5.4vw, 80px);
+  font-weight: 500;
+  line-height: 0.96;
+  letter-spacing: -0.02em;
+}
+
+.type-section-title {
+  font-family: var(--font-display), Georgia, serif;
+  font-size: clamp(36px, 5vw, 76px);
+  font-weight: 600;
+  line-height: 0.98;
+  letter-spacing: -0.02em;
+}
+
+.type-side-title {
+  font-family: var(--font-display), Georgia, serif;
+  font-size: clamp(38px, 4.3vw, 60px);
+  font-weight: 600;
+  line-height: 1.02;
+  letter-spacing: -0.02em;
+}
+
+.type-card-title {
+  font-family: var(--font-display), Georgia, serif;
+  font-size: clamp(22px, 2.1vw, 30px);
+  font-weight: 600;
+  line-height: 1.14;
+  letter-spacing: -0.015em;
+}
+
+.type-body {
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.78;
+  letter-spacing: 0;
+}
+
+.type-lead {
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 1.65;
+  letter-spacing: 0;
+}
+
+.type-label-mono {
+  font-family: var(--font-mono), monospace;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.4;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.type-terminal {
+  font-family: var(--font-mono), monospace;
+  font-size: 13.5px;
+  font-weight: 400;
+  line-height: 1.6;
+  letter-spacing: 0;
+}
+
+.hero-outline-text {
+  color: rgba(56, 189, 248, 0.1);
+  -webkit-text-stroke: 2px #475569;
+}
+
+@layer components {
+  /* Frosted glass capsule surface helper inside @layer components so utility hover/focus classes win */
+  .glass-pill {
+    background: rgba(255, 255, 255, 0.78);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    border: 1px solid rgba(51, 65, 85, 0.12);
+    box-shadow: 0 8px 24px rgba(51, 65, 85, 0.06);
+  }
+
+  .glass-pill-dark {
+    background: rgba(39, 50, 68, 0.82);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    border: 1px solid rgba(203, 213, 225, 0.18);
+    box-shadow: 0 8px 24px rgba(15, 23, 42, 0.16);
+  }
+}
+
+/* Keyframes (transform & opacity only) */
+@keyframes rf-grid-drift {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(40px, 40px, 0);
+  }
+}
+
+@keyframes rf-float {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0);
+  }
+  50% {
+    transform: translate3d(0, -6px, 0);
+  }
+}
+
+@keyframes rf-marquee {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+@keyframes rf-marquee-reverse {
+  0% {
+    transform: translate3d(-50%, 0, 0);
+  }
+  100% {
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes rf-sine-flow {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+@keyframes rf-sine-flow-reverse {
+  0% {
+    transform: translate3d(-50%, 0, 0);
+  }
+  100% {
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes rf-tower-wave {
+  0% {
+    transform: scale(0.35);
+    opacity: 0.75;
+  }
+  100% {
+    transform: scale(1.65);
+    opacity: 0;
+  }
+}
+
+@keyframes rf-text-shimmer {
+  0% {
+    background-position: 200% 50%;
+  }
+  100% {
+    background-position: -100% 50%;
+  }
+}
+
+.slate-shimmer {
+  background-image: linear-gradient(
+    110deg,
+    #1E293B 0%,
+    #1E293B 34%,
+    #64748B 45%,
+    #F8FAFC 50%,
+    #38BDF8 55%,
+    #1E293B 66%,
+    #1E293B 100%
+  );
+  background-size: 240% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: rf-text-shimmer 3.2s linear infinite;
+}
+
+.khakima-shimmer {
+  background-image: linear-gradient(
+    110deg,
+    #0369A1 0%,
+    #0369A1 34%,
+    #38BDF8 45%,
+    #FFFFFF 50%,
+    #7DD3FC 55%,
+    #0369A1 66%,
+    #0369A1 100%
+  );
+  background-size: 240% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: rf-text-shimmer 3.2s linear infinite;
+}
+
+@keyframes rf-pulse-dot {
+  0%,
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.45;
+    transform: scale(0.8);
+  }
+}
+
+@keyframes rf-blink {
+  0%,
+  49% {
+    opacity: 1;
+  }
+  50%,
+  100% {
+    opacity: 0;
+  }
+}
+
+.animate-rf-grid {
+  animation: rf-grid-drift 18s linear infinite;
+}
+
+.animate-rf-float {
+  animation: rf-float 5.8s ease-in-out infinite;
+}
+
+.animate-marquee-top {
+  animation: rf-marquee 28s linear infinite;
+}
+
+.animate-marquee-bottom {
+  animation: rf-marquee-reverse 32s linear infinite;
+}
+
+.marquee-wrapper:hover .animate-marquee-top,
+.marquee-wrapper:hover .animate-marquee-bottom {
+  animation-play-state: paused;
+}
+
+.animate-sine-slow {
+  animation: rf-sine-flow 7.2s linear infinite;
+}
+
+.animate-sine-fast {
+  animation: rf-sine-flow 4.8s linear infinite;
+}
+
+.animate-sine-reverse {
+  animation: rf-sine-flow-reverse 6.2s linear infinite;
+}
+
+.animate-tower-wave-1 {
+  animation: rf-tower-wave 3.2s cubic-bezier(0.16, 1, 0.3, 1) infinite;
+}
+
+.animate-tower-wave-2 {
+  animation: rf-tower-wave 3.2s cubic-bezier(0.16, 1, 0.3, 1) 1.05s infinite;
+}
+
+.animate-tower-wave-3 {
+  animation: rf-tower-wave 3.2s cubic-bezier(0.16, 1, 0.3, 1) 2.1s infinite;
+}
+
+.animate-pulse-sky {
+  animation: rf-pulse-dot 2.2s ease-in-out infinite;
+}
+
+.animate-terminal-cursor {
+  animation: rf-blink 1s step-end infinite;
+}
+
+/* Custom subtle scrollbars */
+.rf-scrollbar::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.rf-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.rf-scrollbar::-webkit-scrollbar-thumb {
+  background: rgba(56, 189, 248, 0.35);
+  border-radius: 999px;
+}
+
+.rf-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: rgba(3, 105, 161, 0.55);
+}
+
+/* Reduced motion overrides */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .slate-shimmer {
+  background-image: linear-gradient(
+    110deg,
+    #1E293B 0%,
+    #1E293B 34%,
+    #64748B 45%,
+    #F8FAFC 50%,
+    #38BDF8 55%,
+    #1E293B 66%,
+    #1E293B 100%
+  );
+  background-size: 240% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: rf-text-shimmer 3.2s linear infinite;
+}
+
+.khakima-shimmer {
+    background: none !important;
+    -webkit-background-clip: border-box !important;
+    background-clip: border-box !important;
+    color: #0369A1 !important;
+  }
+
+  .animate-rf-grid,
+  .animate-rf-float,
+  .animate-marquee-top,
+  .animate-marquee-bottom,
+  .animate-sine-slow,
+  .animate-sine-fast,
+  .animate-sine-reverse,
+  .animate-tower-wave-1,
+  .animate-tower-wave-2,
+  .animate-tower-wave-3,
+  .khakima-shimmer,
+  .animate-pulse-sky,
+  .animate-terminal-cursor {
+    animation: none !important;
+  }
+}
